@@ -48,7 +48,7 @@ by measuring the actual time required to restore backed-up data.
 
 \## Team Members
 
-\- D. Bhargav Reddy
+\- Dharmala Bhargav Reddy
 
 \- Alavala Veda Samhitha
 
